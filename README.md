@@ -7,7 +7,7 @@ I started on **16th September 2025** with the goal of becoming a cybersecurity p
 
 ## 📅 Daily Progress
 - **Day 1 (16 Sept 2025):** Completed *Intro to Offensive Security* and *Intro to Defensive Security* on TryHackMe.  
-- **Day 2 (17 Sept 2025):** Started working on notes and GitHub repo setup.  
+     And Started working on notes and GitHub repo setup.  
 
 ---
 
